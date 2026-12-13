@@ -9,9 +9,9 @@ Con este fin, se decidió emplear la oportunidad para predecir la popularidad de
 
 ------------------------------------------------------------------------
 
-## Resumen de las Decisiones Metodológicas Clave
+## Preprocesamiento
 
-### 1. Preprocesamiento, Depuración y Construcción de Variables
+### 1. Depuración y Construcción de Variables
 
 -   **Depuración de la Muestra**: Se identificaron y eliminaron **1.181 observaciones sin contenido textual** (`n_tokens_content = 0`), correspondientes a errores de recopilación o artículos exclusivamente multimedia. La muestra final de trabajo quedó en **38.463 observaciones válidas**.
 -   **Variable Objetivo Ordinal (`popularidad`)**: Se adaptó a las necesidades del ejercicio discretizándola mediante un criterio que permitiera interpretar lógicamente sus clases, tratando también de corregir su fuerte asimetría:
@@ -33,7 +33,7 @@ Para evitar incorporar ruido y garantizar la parsimonia del modelo, se aplicó u
 
 ------------------------------------------------------------------------
 
-## Arquitectura de Modelos y Evaluación
+## Modelos y Evaluación
 
 Se diseñó un experimento factorial comparando **12 combinaciones posibles**: 3 estructuras x 2 criterios de decisión x 2 conjuntos de datos (reducido vs. completo).
 
@@ -71,7 +71,7 @@ Debido al gran volumen de comparaciones a realizar, se decidió establecer un or
 
 ------------------------------------------------------------------------
 
-## Inferencia, Hallazgos y Análisis de Resultados
+## Inferencia y Resultados
 
 Una vez seleccionado el modelo principal (**Naive Bayes con Ord-MAP** sobre la base reducida), se realizó un análisis exhaustivo de inferencia y predicción para comprender el comportamiento del clasificador y extraer conclusiones sobre los datos.
 
